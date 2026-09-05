@@ -181,13 +181,14 @@
 | 系统 | 下载 |
 | --- | --- |
 | Windows 10 / 11（64 位） | [yuanmotools_1.0.0_x64-setup.exe](https://github.com/yuanmomoya/yuanmotools-package/releases/download/v1.0.0/yuanmotools_1.0.0_x64-setup.exe) |
-| macOS | 即将发布 |
+| macOS（Apple Silicon / Intel） | [yuanmotools_1.0.0_universal.dmg](https://github.com/yuanmomoya/yuanmotools-package/releases/download/v1.0.0/yuanmotools_1.0.0_universal.dmg) |
 
 ### 使用说明
 
 1. 打开 [Releases](https://github.com/yuanmomoya/yuanmotools-package/releases/latest)，下载对应系统的安装包。
 2. **Windows**：双击 `yuanmotools_1.0.0_x64-setup.exe`，按提示完成安装；可从开始菜单或桌面打开。若系统提示无法识别应用，选择「仍要运行」即可。
-3. 安装后无需注册，打开即可使用。文件均在本机处理，不会上传到服务器。
+3. **macOS**：打开 `yuanmotools_1.0.0_universal.dmg`，将 yuanmotools 拖到「应用程序」文件夹。若系统提示无法打开，可右键选择「打开」，或在「系统设置 → 隐私与安全性」中允许。
+4. 安装后无需注册，打开即可使用。文件均在本机处理，不会上传到服务器。
 
 ## 关注公众号
 
