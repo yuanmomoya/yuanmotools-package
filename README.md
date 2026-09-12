@@ -178,14 +178,17 @@
 
 安装包发布在 [GitHub Releases](https://github.com/yuanmomoya/yuanmotools-package/releases)。最新版本：[v1.0.0](https://github.com/yuanmomoya/yuanmotools-package/releases/latest)
 
+国内访问 GitHub 较慢时，也可从 [夸克网盘](https://pan.quark.cn/s/fb06269405f1) 下载。
+
 | 系统 | 下载 |
 | --- | --- |
 | Windows 10 / 11（64 位） | [yuanmotools_1.0.0_x64-setup.exe](https://github.com/yuanmomoya/yuanmotools-package/releases/download/v1.0.0/yuanmotools_1.0.0_x64-setup.exe) |
 | macOS（Apple Silicon / Intel） | [yuanmotools_1.0.0_universal.dmg](https://github.com/yuanmomoya/yuanmotools-package/releases/download/v1.0.0/yuanmotools_1.0.0_universal.dmg) |
+| 夸克网盘（Windows / macOS） | [https://pan.quark.cn/s/fb06269405f1](https://pan.quark.cn/s/fb06269405f1) |
 
 ### 使用说明
 
-1. 打开 [Releases](https://github.com/yuanmomoya/yuanmotools-package/releases/latest)，下载对应系统的安装包。
+1. 打开 [Releases](https://github.com/yuanmomoya/yuanmotools-package/releases/latest) 或 [夸克网盘](https://pan.quark.cn/s/fb06269405f1)，下载对应系统的安装包。
 2. **Windows**：双击 `yuanmotools_1.0.0_x64-setup.exe`，按提示完成安装；可从开始菜单或桌面打开。若系统提示无法识别应用，选择「仍要运行」即可。
 3. **macOS**：打开 `yuanmotools_1.0.0_universal.dmg`，将 yuanmotools 拖到「应用程序」文件夹。若系统提示无法打开，可右键选择「打开」，或在「系统设置 → 隐私与安全性」中允许。
 4. 安装后无需注册，打开即可使用。文件均在本机处理，不会上传到服务器。
